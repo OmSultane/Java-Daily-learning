@@ -1,3 +1,4 @@
+package DSA.Linked_List;
 /**
  * Definition for singly-linked list.
  * class ListNode {
@@ -9,7 +10,7 @@
  *     }
  * }
  */
-public class Solution {
+public class LinkedListCycle141 {
     public boolean hasCycle(ListNode head) {
         if (head == null || head.next == null) {
             return false;

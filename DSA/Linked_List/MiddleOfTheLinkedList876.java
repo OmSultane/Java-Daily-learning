@@ -1,5 +1,4 @@
 package DSA.Linked_List;
-import java.util.*;
 
 public class MiddleOfTheLinkedList876 {
     public ListNode middleNode(ListNode head) {
