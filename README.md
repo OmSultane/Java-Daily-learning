@@ -75,3 +75,15 @@ This repository serves as:
 - Contribute to open source
 
 ---
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/OmSultane/Java-Daily-learning/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [1249-minimum-remove-to-make-valid-parentheses](https://github.com/OmSultane/Java-Daily-learning/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+<!---LeetCode Topics End-->
